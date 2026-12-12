@@ -5,7 +5,7 @@ import { PATHS, pageMetadata } from '@/lib/site'
 export const metadata: Metadata = pageMetadata({
   title: 'Privacy | Dubbledecker',
   description:
-    'Dubbledecker doesn’t collect, store or share personal information. How it uses your location, saved stops and feedback emails.',
+    'Dubbledecker doesn’t collect, store or share personal information. How it uses your location, saved stops, Live Activities and feedback emails.',
   path: PATHS.privacy,
 })
 
@@ -26,7 +26,15 @@ export default function Privacy() {
           </p>
           <p>
             <strong className="font-semibold text-ink">Saved stops.</strong> The stops you save are kept on your iPhone,
-            where the app and its widgets can read them. They never leave your device.
+            where the app and its widgets can read them. The list never leaves your device.
+          </p>
+          <p>
+            <strong className="font-semibold text-ink">Live Activities.</strong> When you open a stop, the app asks our
+            server for that stop’s update channel, and while its Live Activity is on your Lock Screen, the server keeps
+            the times up to date through Apple’s push notification service. The server sees which stop it is, a random
+            identifier for that Live Activity (dropped when it ends, or after 30 minutes), and, like any server, your IP
+            address, which is used only to limit requests and isn’t logged. It doesn’t know who you are and keeps no
+            device identifiers.
           </p>
           <p>
             <strong className="font-semibold text-ink">Feedback.</strong> If you email us from the app, we’ll see your
